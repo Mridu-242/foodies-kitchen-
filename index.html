@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodies Kitchen</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Foodies Kitchen</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#order">Pre-order</a></li>
+            <li><a href="#" onclick="openContactPopup(); return false;">Contact</a></li>
+        </ul>
+
+        <button id="darkModeBtn" onclick="toggleDarkMode()">
+            🌙 Dark Mode
+        </button>
+
+    </nav>
+
+    <section id="home">
+
+        <h1>Welcome to Foodies Kitchen!</h1>
+
+        <p>
+            A taste of home, served with love.
+            Enjoy delicious, fresh and tasty homemade
+            dinners prepared especially for you.
+        </p>
+
+        <p class="timing">
+    🕡 Timings: 6:30 PM – 10:30 PM
+</p>
+
+        <a href="#menu" class="home-btn">
+            Explore Our Menu
+        </a>
+
+    </section>
+
+    <section id="about">
+
+        <h2 class="section-title">About Us</h2>
+
+        <p>
+            Foodies Kitchen is a small homemade dinner
+            service run by Rajesh and Priya, a couple
+            who believe that good food brings people together.
+
+            We prepare fresh, delicious and home-cooked
+            meals with care and love. Our aim is to bring
+            you the comforting taste of homemade food
+            every evening.
+        </p>
+
+    </section>
+
+    <section id="menu">
+
+        <h2 class="section-title">Our Dinner Menu</h2>
+
+        <p class="menu-intro">
+            Freshly prepared, homemade and served with love!
+        </p>
+
+        <p class="menu-note">
+            ✨ Please note: Our menu changes every day!
+        </p>
+
+        <div class="menu-items">
+
+            <div class="menu-card">
+
+                <img src="images/uthappam.jpeg" alt="Uthappam">
+
+                <div class="menu-details">
+                    <h3>Uthappam</h3>
+                    <p>1 piece + Sambar & Chutney</p>
+                    <span class="price">₹20</span>
+                </div>
+
+            </div>
+
+            <div class="menu-card">
+
+                <img src="images/poori.jpeg" alt="Poori">
+
+                <div class="menu-details">
+                    <h3>Poori</h3>
+                    <p>4 pieces + Channa Masala</p>
+                    <span class="price">₹40</span>
+                </div>
+
+            </div>
+
+            <div class="menu-card">
+
+                <img src="images/paniyaram.jpeg" alt="Paniyaram">
+
+                <div class="menu-details">
+                    <h3>Paniyaram</h3>
+                    <p>1 plate</p>
+                    <span class="price">₹50</span>
+                </div>
+
+            </div>
+
+            <div class="menu-card">
+
+                <img src="images/chapathi.jpeg" alt="Chapathi">
+
+                <div class="menu-details">
+                    <h3>Chapathi</h3>
+                    <p>2 pieces + Kuruma</p>
+                    <span class="price">₹40</span>
+                </div>
+
+            </div>
+
+            <div class="menu-card">
+
+                <img src="images/momos.jpeg" alt="Momos">
+
+                <div class="menu-details">
+                    <h3>Momos</h3>
+                    <p>1 plate</p>
+                    <span class="price">₹60</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="order">
+
+        <h2>Pre-order Your Dinner!</h2>
+
+        <p>
+            Place your order through our Google Form
+            and collect it directly from our shop.
+        </p>
+
+        <a href="#" class="order-btn" onclick="confirmOrder(); return false;">
+            Pre-order Here
+        </a>
+
+    </section>
+
+    <section id="contact">
+
+        <h2 class="section-title">Visit Us</h2>
+
+        <p><strong>Foodies Kitchen</strong></p>
+
+        <p>
+            Shop 17, Tower 4,<br>
+            Park Avenue Apartments,<br>
+            Chennai, Tamil Nadu.
+        </p>
+
+        <button class="contact-btn" onclick="openContactPopup()">
+            View Contact Details
+        </button>
+
+    </section>
+
+    <div id="contactPopup" class="popup-overlay"
+         onclick="closePopupOutside(event)">
+
+        <div class="popup-box">
+
+            <button class="close-btn" onclick="closeContactPopup()">
+                &times;
+            </button>
+
+            <h2>Contact Foodies Kitchen ❤️</h2>
+
+            <p><strong>Rajesh and Priya</strong></p>
+            <p>🕡 Opening Hours: 6:30 PM – 10:30 PM</p>
+
+            <p>
+                Shop 17, Tower 4,<br>
+                Park Avenue Apartments,<br>
+                Chennai, Tamil Nadu.
+            </p>
+
+            <p>
+                Please collect your pre-ordered dinner
+                directly from our shop.
+            </p>
+
+            <button class="contact-btn" onclick="closeContactPopup()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <button id="backToTop" onclick="scrollToTop()">
+        ↑ Back to Top
+    </button>
+
+    <footer>
+
+        <p>© 2026 Foodies Kitchen. All Rights Reserved.</p>
+
+        <p>Made with ❤️ and homemade goodness.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
